@@ -46,6 +46,12 @@ innodb_log_file_size=5M
 chown -R mysql:mysql /var/lib/mysql
 6.启动并且登陆验证，启动前查看mysql进程是否还在
 mysqld_safe --defaults-file=/var/lib/mysql/backup-my.cnf --user=mysql --datadir=/var/lib/mysql &
-7.
-
+7.启动成功
+select表内存报错 MySQL Error: #1558
+解决办法：
+[root@server mysql]#mysql_upgrade
+8.迁移数据
+a.备份生产环境a表为a.bak
+b.导出自建库a表数据和表结构导入到生产环境
+c.找出a.bak新增数据更新到恢复后的a表中
 
