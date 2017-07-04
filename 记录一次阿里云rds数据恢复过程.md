@@ -46,5 +46,6 @@ innodb_log_file_size=5M
 chown -R mysql:mysql /var/lib/mysql
 6.启动并且登陆验证，启动前查看mysql进程是否还在
 mysqld_safe --defaults-file=/var/lib/mysql/backup-my.cnf --user=mysql --datadir=/var/lib/mysql &
+7.
 
 
